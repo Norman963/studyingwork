@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-neon-primary: #00FF9C;
+  --color-neon-secondary: #00E5FF;
+  --color-cyber-black: #0A0A0C;
+  --color-cyber-gray: #151619;
+}
+
+@layer base {
+  body {
+    @apply bg-cyber-black text-slate-300 font-sans antialiased;
+  }
+}
+
+.neon-glow {
+  box-shadow: 0 0 15px rgba(0, 255, 156, 0.3);
+}
+
+.cyber-card {
+  @apply bg-cyber-gray border border-white/5 rounded-2xl overflow-hidden transition-all duration-300;
+}
+
+.cyber-card:hover {
+  @apply border-neon-primary/30 scale-[1.02] -translate-y-1;
+  box-shadow: 0 10px 30px -10px rgba(0, 255, 156, 0.2);
+}

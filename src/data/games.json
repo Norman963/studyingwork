@@ -1,0 +1,58 @@
+[
+  {
+    "id": "2048",
+    "title": "2048",
+    "description": "Join the numbers and get to the 2048 tile!",
+    "thumbnail": "https://images.unsplash.com/photo-1614332287897-cdc485fa562d?q=80&w=800&auto=format&fit=crop",
+    "iframeUrl": "https://play2048.co/",
+    "category": "Puzzle"
+  },
+  {
+    "id": "tetris",
+    "title": "Tetris",
+    "description": "The classic block-stacking puzzle game.",
+    "thumbnail": "https://images.unsplash.com/photo-1579373903781-fd5c0c30c4cd?q=80&w=800&auto=format&fit=crop",
+    "iframeUrl": "https://tetris.com/play-tetris",
+    "category": "Puzzle"
+  },
+  {
+    "id": "pacman",
+    "title": "Pac-Man",
+    "description": "Navigate the maze and eat all the dots while avoiding ghosts.",
+    "thumbnail": "https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=800&auto=format&fit=crop",
+    "iframeUrl": "https://www.google.com/logos/2010/pacman10-i.html",
+    "category": "Arcade"
+  },
+  {
+    "id": "snake",
+    "title": "Snake",
+    "description": "Grow your snake by eating apples, but don't hit the walls!",
+    "thumbnail": "https://images.unsplash.com/photo-1518152006812-edab29b069ac?q=80&w=800&auto=format&fit=crop",
+    "iframeUrl": "https://www.google.com/logos/2010/pacman10-i.html",
+    "category": "Arcade"
+  },
+  {
+    "id": "chess",
+    "title": "Master Chess",
+    "description": "Strategic board game for grandmasters and beginners alike.",
+    "thumbnail": "https://images.unsplash.com/photo-1529692236671-f1f6e9460272?q=80&w=800&auto=format&fit=crop",
+    "iframeUrl": "https://poki.com/en/chess",
+    "category": "Strategy"
+  },
+  {
+    "id": "sudoku",
+    "title": "Ultimate Sudoku",
+    "description": "Challenge your mind with daily numerical puzzles.",
+    "thumbnail": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=800&auto=format&fit=crop",
+    "iframeUrl": "https://www.google.com/logos/2010/pacman10-i.html",
+    "category": "Puzzle"
+  },
+  {
+    "id": "retro-racing",
+    "title": "Retro Racing",
+    "description": "High-speed 16-bit racing action.",
+    "thumbnail": "https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=800&auto=format&fit=crop",
+    "iframeUrl": "https://www.google.com/logos/2010/pacman10-i.html",
+    "category": "Racing"
+  }
+]
